@@ -1,0 +1,14 @@
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+logs/*.log
+configs/runtime_config.json
+configs/active_config.json
+configs/candidate_config.json
+configs/adopted_configs/
+data/raw/
+data/processed/
+data/features/
+reports/backtests/
+reports/data_quality/*.json

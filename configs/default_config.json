@@ -1,0 +1,72 @@
+{
+  "symbol": "ETHUSDC",
+  "quote_asset": "USDC",
+  "default_timeframe": "1m",
+  "default_start_capital_usdc": 100.0,
+  "default_time_budget_minutes": 60,
+  "default_risk_profile": "mittel",
+  "allowed_risk_profiles": [
+    "leicht",
+    "mittel",
+    "stark"
+  ],
+  "timeframe": "1m",
+  "start_capital_usdc": 100.0,
+  "start_capital": 100.0,
+  "risk_profile": "mittel",
+  "stake": 100.0,
+  "default_fee_model": {
+    "type": "fixed_rate",
+    "fee_rate": 0.001
+  },
+  "default_slippage_model": {
+    "type": "basis_points",
+    "slippage_bps": 5
+  },
+  "fee_rate": 0.001,
+  "slippage_bps": 5,
+  "max_open_positions": 1,
+  "max_stake_pct": 1.0,
+  "binance_rules": {
+    "tick_size": 0.01,
+    "step_size": 0.0001,
+    "min_qty": 0.0001,
+    "min_notional": 5.0,
+    "quantity_precision": 4,
+    "price_precision": 2
+  },
+  "strategies": [
+    "trend_pullback",
+    "trend_follow",
+    "mean_reversion",
+    "momentum_breakout",
+    "micro_scalp",
+    "panic_bounce",
+    "range_reversion",
+    "volatility_breakout",
+    "session_momentum",
+    "weekly_momentum",
+    "daily_trend",
+    "strong_breakout"
+  ],
+  "backtest": {
+    "history_years": 3,
+    "minimum_history_years": 3,
+    "target_history_years_if_not_robust": 5,
+    "extend_history_when_blindtest_not_robust": true,
+    "window_days": 1095,
+    "training_days": 730,
+    "blindtest_days": 365
+  },
+  "allowed_modes": [
+    "idle",
+    "backtest",
+    "paper",
+    "testtrade",
+    "live",
+    "error"
+  ],
+  "engine_version": "0.1.0",
+  "config_version": "0.1.0",
+  "report_version": "0.1.0"
+}
